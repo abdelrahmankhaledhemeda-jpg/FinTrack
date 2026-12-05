@@ -1,4 +1,9 @@
-import { useState, useEffect } from "react";
+import Transactions from "./pages/Transactions";
+import Budgets from "./pages/Budgets";
+import SavingsGoals from "./pages/SavingsGoals";
+import Bills from "./pages/Bills";
+import Categories from "./pages/Categories";
+import { useState, useEffect } from "react"; 
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Navbar from "./components/Navbar";
 import ProtectedRoute from "./components/ProtectedRoute";
@@ -45,7 +50,21 @@ export default function App() {
             </ProtectedRoute>
           }
         />
-      </Routes>
+        <Route
+            path="/dashboard"
+            element={
+              <ProtectedRoute user={user}>
+                <Dashboard user={user} />
+              </ProtectedRoute>
+            }
+          />
+          <Route path="/transactions" element={<ProtectedRoute user={user}><Transactions /></ProtectedRoute>} />
+          <Route path="/budgets" element={<ProtectedRoute user={user}><Budgets /></ProtectedRoute>} />
+          <Route path="/savings-goals" element={<ProtectedRoute user={user}><SavingsGoals /></ProtectedRoute>} />
+          <Route path="/bills" element={<ProtectedRoute user={user}><Bills /></ProtectedRoute>} />
+          <Route path="/categories" element={<ProtectedRoute user={user}><Categories /></ProtectedRoute>} />
+        </Routes>
+      
     </BrowserRouter>
   );
 }

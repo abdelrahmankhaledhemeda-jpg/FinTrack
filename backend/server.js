@@ -13,6 +13,11 @@ app.get("/api/health", (req, res) => {
 });
 
 app.use("/api/auth", authRoutes);
+app.use("/api/transactions", require("./routes/transactionRoutes"));
+app.use("/api/budgets", require("./routes/budgetRoutes"));
+app.use("/api/savings-goals", require("./routes/savingsGoalRoutes"));
+app.use("/api/bills", require("./routes/billRoutes"));
+app.use("/api/categories", require("./routes/categoryRoutes"));
 
 const PORT = process.env.PORT || 3000;
 
