@@ -10,8 +10,8 @@
 |---|---|---|---|
 | Abdelrahman Hemeda | 16002772 | T1 | abdelrahmankhaledhemeda-jpg |
 | Omar Mohammed | 16003921 | T9 | [Omar's GitHub username] |
-| [Member 3 Name] | [ID] | [T#] | [username] |
-| [Member 4 Name] | [ID] | [T#] | [username] |
+| Omar Ayman | 13001076 | T1 | omaraymanngit |
+| Mohamed Ramez | 13006969 | T1 | mohamedramez2005-ship-it |
 | [Member 5 Name] | [ID] | [T#] | [username] |
 | [Member 6 Name] | [ID] | [T#] | [username] |
 
@@ -49,8 +49,8 @@ FinTrack is a personal finance and budget management web application designed fo
 |---|---|
 | Abdelrahman Hemeda | 1. Registration and login |
 | Omar Mohammed | 2. Manage transactions |
-| [Member 3 Name] | 3. Manage monthly budgets |
-| [Member 4 Name] | 4. Track savings goals |
+| Omar Ayman | 3. Manage monthly budgets |
+| Mohamed Ramez | 4. Track savings goals |
 | [Member 5 Name] | 5. Manage recurring bills |
 | [Member 6 Name] | 6. Manage custom categories |
 
