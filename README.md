@@ -12,8 +12,8 @@
 | Omar Mohammed | 16003921 | T9 | [Omar's GitHub username] |
 | Omar Ayman | 13001076 | T1 | omaraymanngit |
 | Mohamed Ramez | 13006969 | T1 | mohamedramez2005-ship-it |
-| [Member 5 Name] | [ID] | [T#] | [username] |
-| [Member 6 Name] | [ID] | [T#] | [username] |
+| Omar Samir | 16007296 | T7 | omarmohamedsamir71-wq |
+| Amr Ezzat | 16005994 | T7 | aamrezzatt |
 
 ## 2. The idea
 
@@ -51,8 +51,8 @@ FinTrack is a personal finance and budget management web application designed fo
 | Omar Mohammed | 2. Manage transactions |
 | Omar Ayman | 3. Manage monthly budgets |
 | Mohamed Ramez | 4. Track savings goals |
-| [Member 5 Name] | 5. Manage recurring bills |
-| [Member 6 Name] | 6. Manage custom categories |
+| Omar Samir | 5. Manage recurring bills |
+| Amr Ezzat | 6. Manage custom categories |
 
 ## 5. Data model
 
