@@ -31,6 +31,7 @@ export default function Login({ onAuth }) {
         <input type="email" placeholder="Email" value={email} onChange={(e) => setEmail(e.target.value)} required />
         <input type="password" placeholder="Password" value={password} onChange={(e) => setPassword(e.target.value)} required />
         <button type="submit">Login</button>
+        <p style={{ marginTop: 10 }}><Link to="/forgot-password">Forgot Password?</Link></p>
       </form>
       <p>No account yet? <Link to="/register">Register</Link></p>
     </main>

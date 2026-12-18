@@ -1,3 +1,5 @@
+import ForgotPassword from "./pages/ForgotPassword";
+import ResetPassword from "./pages/ResetPassword";
 import Transactions from "./pages/Transactions";
 import Budgets from "./pages/Budgets";
 import SavingsGoals from "./pages/SavingsGoals";
@@ -42,6 +44,8 @@ export default function App() {
         <Route path="/" element={<Home user={user} />} />
         <Route path="/register" element={<Register onAuth={handleAuth} />} />
         <Route path="/login" element={<Login onAuth={handleAuth} />} />
+        <Route path="/forgot-password" element={<ForgotPassword />} />
+<Route path="/reset-password/:token" element={<ResetPassword />} />
         <Route
           path="/dashboard"
           element={
