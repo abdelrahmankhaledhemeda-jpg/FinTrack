@@ -17,16 +17,19 @@ import { apiRequest } from "./api";
 
 export default function App() {
   const [user, setUser] = useState(null);
+  const [loading, setLoading] = useState(true);
 
   useEffect(() => {
     const token = localStorage.getItem("token");
     if (token) {
       apiRequest("/auth/me")
         .then((data) => setUser(data.user))
-        .catch(() => localStorage.removeItem("token"));
+        .catch(() => localStorage.removeItem("token"))
+        .finally(() => setLoading(false));
+    } else {
+      setLoading(false);
     }
   }, []);
-
   function handleAuth(token, userData) {
     localStorage.setItem("token", token);
     setUser(userData);
@@ -36,7 +39,7 @@ export default function App() {
     localStorage.removeItem("token");
     setUser(null);
   }
-
+if (loading) return <p>Loading...</p>;
   return (
     <BrowserRouter>
       <Navbar user={user} onLogout={handleLogout} />
